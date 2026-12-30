@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kosmodrom-token": {
+      "type": "http",
+      "url": "https://mcp-pat.kosmodrom.ai",
+      "headers": {
+        "Authorization": "Bearer ${user_config.kosmodrom_token}"
+      }
+    }
+  }
+}

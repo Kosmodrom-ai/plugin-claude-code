@@ -1,0 +1,21 @@
+{
+  "name": "kosmodrom",
+  "version": "1.0.0",
+  "description": "Kosmodrom task tracker in Claude Code: projects, features, tasks, bugs, team chats and code context through the Kosmodrom MCP server.",
+  "author": {
+    "name": "SOFTARTEL LIMITED",
+    "email": "info@soft-artel.com",
+    "url": "https://www.kosmodrom.ai/en/"
+  },
+  "homepage": "https://www.kosmodrom.ai/en/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "kosmodrom",
+    "task-tracker",
+    "project-management",
+    "mcp",
+    "tasks",
+    "bugs"
+  ]
+}

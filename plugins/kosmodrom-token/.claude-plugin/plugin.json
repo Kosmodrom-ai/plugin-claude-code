@@ -1,0 +1,31 @@
+{
+  "name": "kosmodrom-token",
+  "version": "1.0.0",
+  "description": "Kosmodrom task tracker in Claude Code using a personal access token instead of OAuth.",
+  "author": {
+    "name": "SOFTARTEL LIMITED",
+    "email": "info@soft-artel.com",
+    "url": "https://www.kosmodrom.ai/en/"
+  },
+  "homepage": "https://www.kosmodrom.ai/en/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "kosmodrom",
+    "task-tracker",
+    "project-management",
+    "mcp",
+    "tasks",
+    "bugs",
+    "pat"
+  ],
+  "userConfig": {
+    "kosmodrom_token": {
+      "type": "string",
+      "title": "Kosmodrom personal access token",
+      "description": "Personal access token issued in your Kosmodrom profile under AI agents. Stored securely by Claude Code and sent as a Bearer token to https://mcp-pat.kosmodrom.ai.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
