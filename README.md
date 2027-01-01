@@ -44,7 +44,7 @@ The plugins only forward requests to the Kosmodrom MCP endpoints (`https://mcp.k
 - [Grok Build (formerly Cursor)](https://github.com/Kosmodrom-ai/plugin-cursor)
 - [VS Code & GitHub Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode)
 - [Kimi Code](https://github.com/Kosmodrom-ai/plugin-kimi-code)
-- [Gemini CLI](https://github.com/Kosmodrom-ai/plugin-gemini)
+- [Google Antigravity](https://github.com/Kosmodrom-ai/plugin-antigravity)
 
 ## License
 
